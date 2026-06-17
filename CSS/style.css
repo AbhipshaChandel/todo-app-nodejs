@@ -1,0 +1,123 @@
+body {
+  justify-items: center;
+  margin: 0px;
+  padding: 0px;
+  background-color: #f0ebeb;
+}
+
+.container {
+  height: 100vh;
+  width: 100vw;
+}
+
+.todo-header {
+  justify-items: center;
+  background: linear-gradient(
+    135deg,
+    rgb(10, 62, 10),
+    rgb(18, 94, 18),
+    rgb(4, 64, 4)
+  );
+  padding: 4px;
+}
+
+.heading {
+  font-size: 50px;
+  color: white;
+  margin: 6px;
+}
+
+.todo-buttons {
+  justify-self: center;
+  padding: 12px 2px;
+}
+
+.btn {
+  height: 44px;
+  width: 110px;
+  border: 1px solid transparent;
+  margin: 3px 0px;
+  background-color: rgba(2, 178, 2, 0.311);
+  color: black;
+  font-size: 17px;
+}
+
+.btn:hover {
+  background-color: rgb(48, 143, 48);
+  color: white;
+}
+
+.btn:focus {
+  background-color: rgb(16, 104, 16);
+  color: white;
+}
+
+.todo-input {
+  display: flex;
+  width: 950px;
+  justify-items: center;
+  justify-content: space-between;
+  margin-top: 35px;
+  margin-inline: auto;
+  padding: 10px 2px;
+}
+
+.input {
+  height: 45px;
+  width: 400px;
+  border-radius: 5px;
+  border: 2px solid rgba(82, 79, 79, 0.349);
+  padding-inline: 5px;
+  font-size: 18px;
+}
+
+.date {
+  height: 45px;
+  border-radius: 5px;
+  border: 2px solid rgba(82, 79, 79, 0.349);
+}
+
+.add-btn {
+  height: 40px;
+  border-radius: 5px;
+  background-color: rgb(48, 143, 48);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  font-size: large;
+}
+
+.add-btn:hover {
+  background-color: rgb(33, 104, 33);
+}
+
+ul {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  justify-self: center;
+  padding: 0px;
+  margin-top: 25px;
+}
+
+.ul li {
+  display: flex;
+  list-style: none;
+  height: 68px;
+  width: 900px;
+  border: 2px solid rgba(65, 65, 65, 0.354);
+  justify-content: space-between;
+  align-items: center;
+  font-size: large;
+  padding: 0px 25px;
+  background-color: rgba(255, 255, 255, 0.692);
+}
+
+.ul li button {
+  height: 35px;
+  border: none;
+  border-radius: 25px;
+  padding: 2px 8px;
+  color: white;
+  background: red;
+}
