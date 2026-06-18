@@ -1,41 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Todo-app</title>
-    <link rel="stylesheet" href="CSS/style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="CSS/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
     <div class="todo-taskcounter">
-        <div class="all"></div>
-        <div class="completd"></div>
-        <div class="pending"></div>
+      <div class="pending"></div>
     </div>
     <div class="container">
-        <div class="todo-header">
-            <h1 class="heading">TO DO LIST</h1>
-        </div>
-        
-         <div class="todo-buttons">
-            <button class="btn all-btn">Today</button>
-            <button class="btn complete-btn">Completed</button>
-            <button class="btn pending-btn">Pending</button>
-        </div>
+      <div class="todo-header">
+        <h1 class="heading">TO DO LIST</h1>
+      </div>
 
-        <div class="todo-input">
-            <div>
-            <input class="input" type="text" placeholder="Add task...">
-            <input class="date" type="date">
-            </div>
-            <button class="add-btn">Add Task</button>
+      <div class="todo-buttons">
+        <button onclick="list_name('Today')" class="btn today-btn">Today</button>
+        <button onclick="list_name('Completed')" class="btn completed-btn">Completed</button>
+        <button onclick="list_name('Pending')" class="btn pending-btn">Pending</button>
+      </div>
+
+      <div class="todo-input">
+        <div>
+          <input class="input" type="text" placeholder="Add task..." />
+          <input class="date" type="date" />
         </div>
+        <button class="add-btn">Add Task</button>
+      </div>
 
-       
-          
-        <ul class="ul"></ul>
-
+      <ul class="ul"></ul>
     </div>
     <script src="JS/script.js"></script>
-</body>
+  </body>
 </html>

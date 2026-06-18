@@ -3,6 +3,21 @@ body {
   margin: 0px;
   padding: 0px;
   background-color: #f0ebeb;
+  position: relative;
+}
+
+.pending {
+  position: absolute;
+  right: 30px;
+  top: 88px;
+  height: 40px;
+  width: 130px;
+  background-color: rgba(29, 125, 29, 0.895);
+  align-content: center;
+  padding: 1px 8px;
+  font-size: 18px;
+  color: white;
+  border-radius: 8px;
 }
 
 .container {
@@ -15,7 +30,7 @@ body {
   background: linear-gradient(
     135deg,
     rgb(10, 62, 10),
-    rgb(18, 94, 18),
+    rgba(29, 125, 29, 0.895),
     rgb(4, 64, 4)
   );
   padding: 4px;
@@ -40,11 +55,6 @@ body {
   background-color: rgba(2, 178, 2, 0.311);
   color: black;
   font-size: 17px;
-}
-
-.btn:hover {
-  background-color: rgb(48, 143, 48);
-  color: white;
 }
 
 .btn:focus {
@@ -87,14 +97,10 @@ body {
   font-size: large;
 }
 
-.add-btn:hover {
-  background-color: rgb(33, 104, 33);
-}
-
 ul {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
   justify-self: center;
   padding: 0px;
   margin-top: 25px;
@@ -103,6 +109,7 @@ ul {
 .ul li {
   display: flex;
   list-style: none;
+  cursor: pointer;
   height: 68px;
   width: 900px;
   border: 2px solid rgba(65, 65, 65, 0.354);
@@ -113,11 +120,26 @@ ul {
   background-color: rgba(255, 255, 255, 0.692);
 }
 
-.ul li button {
+.delbtn {
   height: 35px;
   border: none;
   border-radius: 25px;
   padding: 2px 8px;
   color: white;
   background: red;
+}
+
+.btncontainer {
+  display: flex;
+  gap: 15px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: rgb(180, 178, 178);
+}
+
+.active{
+  background-color: rgb(33, 104, 33);
+  color: white;
 }
